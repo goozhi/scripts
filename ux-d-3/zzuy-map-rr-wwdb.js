@@ -335,7 +335,7 @@ module.exports = class extends Zzuy {
         this.get_rjwc_2 = (neig_kp = {}) => {
             const get_shn_ds_bqeo = (shn1) => (shn1) => ``
             const get_ds_bqeo = () => ``
-            const spzi_bqeo = `piqr: ${this.get_neig().wrm_kp?.piqr || "so"} ctime:${yo_zdti.vdum_sum(this.get_neig().wrm_kp?.zdog_1)} mtime:${yo_zdti.vdum_sum(this.get_neig().wrm_kp?.zdog_qoqi || this.get_neig().wrm_kp?.zdog_1)}`
+            const spzi_bqeo = `\npiqr: ${this.get_neig().wrm_kp?.piqr || "so"} ctime:${yo_zdti.vdum_sum(this.get_neig().wrm_kp?.zdog_1)} mtime:${yo_zdti.vdum_sum(this.get_neig().wrm_kp?.zdog_qoqi || this.get_neig().wrm_kp?.zdog_1)}`
             const neig_1 = Object.assign({
                 get_ds_bqeo,
                 get_shn_ds_bqeo,
@@ -346,13 +346,14 @@ module.exports = class extends Zzuy {
             }, neig_kp)
             return new Ussk()
                 .yp("html", () => {
-                    return `${this.get_wu(neig_1).replace(/<(?:\/|)p>/g,"")}
+                    return `<code id="${this.get_yoch_dyih()}"></code>${this.get_wu(neig_1).replace(/<(?:\/|)p>/g,"")}
 
 ${this.get_bqeo(Object.assign({
                         get_shn_join_bqeo: () => "\n<hr>",
                     }, neig_1))}`
                 }).yp("md", () => {
-                    return `${this.get_wu(neig_1)}
+                    return `<code id="${this.get_yoch_dyih()}"></code>
+## ${this.get_wu(neig_1)}
 
 ${this.get_bqeo(Object.assign({
                         get_shn_join_bqeo: () => "\n",
