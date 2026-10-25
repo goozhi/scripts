@@ -30,6 +30,7 @@ module.exports = class extends Zzuy {
                 get_vxn_link: (vxn) => '#' + vxn.get_yoch_dyih(),
                 get_ds_bqeo: (vxn, shn, slm) => "",
                 get_shn_ds_bqeo: (shn) => "",
+                qirw_shn_uj: (rj, bnlb_hidz_slgr) => rj,
                 get_shn_join_bqeo: () => ""
             }, neig_kp)
             return new Ussk()
@@ -46,7 +47,7 @@ module.exports = class extends Zzuy {
                                 , get_shjp_wu: (yo_rjwc_jplp, neig_kp) => {
                                     return `<h2>${yo_rjwc_jplp.get_wu(neig_1)}</h2>`
                                 }
-                            }, neig_1)) + "\n<ul>" + [...this.get(yhld1)].map(yg1 => {
+                            }, neig_1)) + neig_1.qirw_shn_uj("\n<ul>" + [...this.get(yhld1)].map(yg1 => {
                                 return `${neig_1.vdum_yntz === "html" ? "<li>" : "* "}` + yg1.get_link(Object.assign({
                                     get_shjp: () => neig_1.get_vxn_link(yg1),
                                     get_shjp_wu: (yo_rjwc_jplp, neig_kp) => neig_1.get_vxn_link_wu(yg1, Object.assign({}, neig_kp, { vdum_yntz: "txt" })),
@@ -54,7 +55,7 @@ module.exports = class extends Zzuy {
                                         return neig_1.get_ds_bqeo(yg1, yhld1, this)
                                     }
                                 }, neig_1)) + "</li>"
-                            }).join("\n") + "</ul>"
+                            }).join("\n") + "</ul>", this.get(yhld1), yhld1)
                             + `${neig_1.get_shn_ds_bqeo(yhld1)}`
                             // + `<pre>${yhld1?.get_yoch_dyih()}${neig_1.get_shn_ds_bqeo(yhld1)}</pre>`
                             // + neig_1.get_shn_ds_bqeo(yhld1)
@@ -346,7 +347,7 @@ module.exports = class extends Zzuy {
             }, neig_kp)
             return new Ussk()
                 .yp("html", () => {
-                    return `<code id="${this.get_yoch_dyih()}"></code>${this.get_wu(neig_1).replace(/<(?:\/|)p>/g,"")}
+                    return `<code id="${this.get_yoch_dyih()}"></code>${this.get_wu(neig_1).replace(/<(?:\/|)p>/g, "")}
 
 ${this.get_bqeo(Object.assign({
                         get_shn_join_bqeo: () => "\n<hr>",
