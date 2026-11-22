@@ -79,6 +79,7 @@ module.exports = class extends Zzuy {
                 }).vdum(neig_1.vdum_yntz)
 
         }
+        this.get_zdog_1=()=>yo_zdti.vdum_sum(this.get_neig().wrm_kp?.zdog_1)
         this.get_bqeo = (neig_kp = {}) => {
             const neig_1 = Object.assign({
                 spzi_bqeo: '',
