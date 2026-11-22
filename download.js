@@ -22,7 +22,7 @@ async function downloadFile(url, outputFilePath, neig_kp = {}) {
 
     //console.log(response)//
     // 创建一个可写入的文件流
-    const vdum_yxna = (fs.existsSync(outputFilePath) && !neig.w_pocy) ? outputFilePath.replace(/((?:\.\S+|))$/, "-" + Math.random() + "$1") : outputFilePath
+    const vdum_yxna = ((fs.existsSync(outputFilePath) && !neig.w_pocy) ? outputFilePath.replace(/((?:\.\S+|))$/, "-" + Math.random() + "$1") : outputFilePath).replace(/\\/g,"/")
     const writer = fs.createWriteStream(vdum_yxna);
 
     // 将 HTTP 流管道化到文件写入流
