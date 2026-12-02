@@ -17,6 +17,7 @@ const Diwr_err = require('../../../diwr_err.js')
 const wrvr_kp = require('../index.js')
 const yj_lzjk = require('../../../yj_lzjk.js')
 const uzms = require('../../../uzms.js')
+
 async function wrvrOpr(neig_kp) {
     const vnwm_ilws = [yhrj_sjbx_kp, ztwm_kp]
     const yhrj_sjbx = JSON.parse(fs.readFileSync(yxna_sjbx).toString())
@@ -48,6 +49,20 @@ async function wrvrOpr(neig_kp) {
             } else {
                 throw new Error("mcvn nrap")
             }
+        } else if (user_params._[1] === "vdum_ztwy") {
+            outputs.outputText = (() => {
+                const yxna_vdum = user_params.lastParams
+                if (!fs.existsSync(path.dirname(yxna_vdum))) {
+                    uzms("csrf-bi yxna n nikc ac zznq-" + yxna_vdum)
+                } else {
+                    const wrm1 = Object.fromEntries(Object.entries(wrvr_kp.diwr_non_eysj).map(rn1 => [rn1[0], rn1[1].yhrj]))
+
+                    const rj_1 = JSON.stringify(wrm1, null, 2)
+                    fs.writeFileSync(yxna_vdum, rj_1)
+                    return "cd vdum ab: " + yxna_vdum
+                }
+            })()
+
         } else if (user_params._[1] === "uace") {
             wrvr_kp.uace()
             return 'Cd uace'
