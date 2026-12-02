@@ -1,3 +1,4 @@
+const bsVnwm = require("../user_params-ldfs-atvn/bsVnwm")
 const nc_nikc = require('../nc_nikc.js')
 const Ussk = require("../ux/ussk");
 const fs = require("fs")
@@ -15,7 +16,8 @@ module.exports = new Ussk({
     
     
 `
-}).set_joly_atvn((bnll, wm_lsud, user_params) => {
+}).set_joly_atvn((bnll, wm_lsud, user_params, neig_kp) => {
+    const { outputs } = neig_kp
     outputs.outputText = (() => {
         return bsVnwm(user_params).map(rn1 => {
             if (path.isAbsolute(rn1)) {
