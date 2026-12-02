@@ -20,6 +20,7 @@ async function hfbc_exym_cln_scripts() {
         .set('SturnR', SturnR)
         .set('yj_lzjk', yj_lzjk)
         .set('fo_ussk', fo_ussk)
+        .set("ussk_atvn", ussk_atvn)
     map_atvn_slgr.forEach((yg1, fo1) => {
         const rj_vdum = (() => {
             const rj_1 = yg1.toString()
@@ -34,6 +35,18 @@ async function hfbc_exym_cln_scripts() {
     return diwr_msg
 }
 module.exports = hfbc_exym_cln_scripts
+
+function ussk_atvn(map_kp = new Map(), neig_kp = {}) {
+	const map_1 = new Map()
+	map_kp.forEach((yg1, fo1) => {
+		if (fo1.push) {
+			fo1.forEach(rn1 => map_1.set(rn1, yg1))
+		} else {
+			map_1.set(fo1, yg1)
+		}
+	})
+	return new fo_ussk([...map_1], neig_kp)
+}
 
 function copyToClipboard(string_1) {
     const tempInput = document.createElement('textarea');
